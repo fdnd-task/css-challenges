@@ -25,7 +25,7 @@
 
 📊 ⸺ 🟥 ⬛️ 
 
-🧑‍💻 ⸺  
+🧑‍💻 ⸺ 
 <a href="https://codepen.io/editor/shooft/pen/01a11d74-247a-7aba-bfcc-4bf3e98c7399" target="_blank" rel="noopener noreferrer">code voor jou</a> :: 
 <a href="https://codepen.io/editor/shooft/pen/01a11d74-3097-7cee-a805-dbbc27f86790" target="_blank" rel="noopener noreferrer">voorbeeld</a> 
 (CodePen)  
