@@ -7,13 +7,26 @@ Op dinsdagen kennismaken en oefenen met CSS (en soms met JS). Soms is het onderw
 
 ## Planning  
 
+### dinsdag 1 dec
+⏰ ⸺ **9:30 - ca 12:30 uur**  
+🐸 ⸺ challenge 9: **[animations + beetje JS](challenge_animate.md)**  
+📊 ⸺ niveau: starters en verder   
+🙋 ⸺ voor: even aanmelden - max 24  
+
+### dinsdag 8 dec
+⏰ ⸺ **9:30 - ca 12:30 uur**  
+🪄 ⸺ challenge 10: **[:has()](challenge_has.md)**  
+📊 ⸺ niveau: medium tot gevorderden   
+🙋 ⸺ voor: even aanmelden - max 24  
+
+
+## Done 2026/27
+
 ### dinsdag 17 nov
 ⏰ ⸺ **9:30 - ca 12:30 uur**  
 🎛️ ⸺ challenge 8: **[forms en co](challenge_states.md)**   
 📊 ⸺ niveau: van starters tot wizards   
-🙋 ⸺ voor: even aanmelden - max 24 
-
-## Done 2026/27
+🙋 ⸺ voor: even aanmelden - max 24  
 
 ### dinsdag 10 nov
 ⏰ ⸺ **9:30 - ca 12:30 uur**  
